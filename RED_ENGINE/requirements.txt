@@ -1,0 +1,8 @@
+numpy>=1.26
+pandas>=2.1
+streamlit>=1.36
+plotly>=5.22
+psutil>=5.9
+dask[distributed]>=2024.5
+pytest>=8.0
+reportlab>=4.0

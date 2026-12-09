@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="180" viewBox="0 0 640 180" role="img" aria-labelledby="title desc">
+  <title id="title">RED ENGINE</title>
+  <desc id="desc">Red Engine mark: a fast turbine blade inside a sharp engine shield.</desc>
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5268"/>
+      <stop offset="1" stop-color="#c90024"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g transform="translate(12 8)">
+    <path d="M78 4 148 30 136 101 78 165 20 101 8 30Z"
+          fill="#11141c" stroke="url(#red)" stroke-width="8" stroke-linejoin="bevel"/>
+    <path d="M8 48H39L18 68H43M148 48h-31l21 20h-25"
+          fill="none" stroke="#ff334f" stroke-width="6" stroke-linecap="square"/>
+    <path d="M28 119 58 99M128 119 98 99" stroke="#ff5268" stroke-width="5"/>
+    <g class="rotor" transform="translate(78 82)" filter="url(#glow)">
+      <path d="M-4-48 18-11 4 2-17-10Z" fill="#fff"/>
+      <path d="M45-6 10 18-3 4 10-17Z" fill="#ff334f"/>
+      <path d="M5 47-18 10-4-3 17 10Z" fill="#fff"/>
+      <path d="M-45 5-10-18 3-4-10 17Z" fill="#ff334f"/>
+      <path d="m-2-2 17 1-12 8 2 15-10-12-15 4 9-12-8-13 14 7Z"
+            fill="#ff334f" stroke="#fff" stroke-width="2"/>
+    </g>
+  </g>
+  <g class="speed-lines" fill="none" stroke="url(#red)" stroke-width="4" opacity=".8">
+    <path d="M155 44h22l-9 7h-13"/>
+    <path d="M151 62h31l-11 7h-16"/>
+    <path d="M155 80h18l-8 7h-12"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="900">
+    <text x="190" y="86" fill="#fff" font-size="55" letter-spacing="5">RED ENGINE</text>
+    <path d="M193 103h386" stroke="url(#red)" stroke-width="6"/>
+    <path d="m580 103 18-6-5 12Z" fill="#ff334f"/>
+    <text x="194" y="137" fill="#d5dae2" font-size="17" letter-spacing="3.2">PORTFOLIO RISK INTELLIGENCE</text>
+  </g>
+  <style>
+    .rotor { transform-box: fill-box; transform-origin: center; animation: turbine-spin .9s linear infinite; }
+    .speed-lines { animation: exhaust .65s ease-in-out infinite alternate; }
+    @keyframes turbine-spin { to { transform: rotate(360deg); } }
+    @keyframes exhaust { from { opacity:.28; transform:translateX(-4px); } to { opacity:1; transform:translateX(5px); } }
+    @media (prefers-reduced-motion: reduce) { .rotor,.speed-lines { animation: none; } }
+  </style>
+</svg>
